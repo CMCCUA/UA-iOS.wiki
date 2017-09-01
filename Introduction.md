@@ -1,0 +1,7 @@
+<h1>项目介绍</h1>
+<p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">简介：统一认证iOS SDK</p>
+<p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">1.1.什么是统一认证iOS SDK：统一认证 iOS SDK是一套基于iOS 8.0及以上版本设备的应用程序接口， 您可以通过该接口实现丰富的注册、登录等功能。</p>
+<p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">1.2.本文面向的读者： 统一认证SDK是提供给具有一定iOS编程经验和了解面向对象概念的读者使用。您在使用中遇到任何问题，都可以通过对应接口人反馈给我们。</p>
+<p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">语言： 纯Objective-c开发</p>
+<p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">1.3.兼容性： 支持iOS8.0 及以上系统。</p>
+<p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">定位：自动登录（一键登录）：无需用户输入用户名密码，自动完成本机号码登录。 手工登录：用户使用短信验证码或用户名密码实现登录。</p>
