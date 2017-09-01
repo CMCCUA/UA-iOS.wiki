@@ -13,5 +13,7 @@
 <p style="margin-top: 15px; margin-bottom: 15px; color: #333333; font-family: Helvetica, arial, freesans, clean, sans-serif; font-size: 15px; line-height: 25px;">定位：自动登录（一键登录）：无需用户输入用户名密码，自动完成本机号码登录。 手工登录：用户使用短信验证码或用户名密码实现登录。</p>
 <h1>Introduction</h1>
 <p>See the page for Introduction: [[Introduction]].</p>
-
+<h1>QuickStart</h1>
+<p>See the page for quick start: [[QuickStart]].</p>
+<p> </p>
 
